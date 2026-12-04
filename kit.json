@@ -1,0 +1,98 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4",
+  "phase": "dev",
+  "bundle_sha256": "d3525b2986bd29bb40bce761c40487b949ef3bfe81ff849540a732c3754eeb7f",
+  "dataset_sha256": "d39eb6ab15cecdb24cd6284af87b2f757dad02b5077c9c4bfb39f9d1004ab479",
+  "harness_version": "harness@c4aa58ceadd70387a8d7468effb3366160c601d69cb38baae6b45e46ab8fb80c node v26.13.1",
+  "scorer_version": "scorer@32d66e947e1eb88e06d381a3976086df9b712277e9573321d790cc60a89b6358",
+  "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+  "protocol": "agent-fun/btc-ledger/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "7685f8ca5bf55d328135a385d8945116873a3d8a5b8c8fbe7738921b535e95fb",
+      "size": 80294
+    },
+    {
+      "path": "baselines/hold/main.ts",
+      "sha256": "c5e126d1a9c3e5e9662a2a49f80c09a27d67380c23f177f19810fa9a0b2c708b",
+      "size": 2875
+    },
+    {
+      "path": "baselines/momentum-python/main.py",
+      "sha256": "53826332c25c7b1566d5164ee5e58961d5d94b77ad8432908e2df9bc32769b31",
+      "size": 5150
+    },
+    {
+      "path": "baselines/momentum/main.ts",
+      "sha256": "310d45aa09d7aa1d8d2e7dba5fdc87fbb0b8c9849833759f6b9e587132b7a606",
+      "size": 5870
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "3e97119b6715a97cbcae961f001ddadd14afce205fc17e167a8e8c9c91676e46",
+      "size": 18245568
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "1ccc12a1eabba04b61facf1691f64969fa76b4349c13c596526a5375acad762a",
+      "size": 18769
+    },
+    {
+      "path": "dataset/candles/BTC.ndjson.gz",
+      "sha256": "44af44a909d26f29d14a6fb8e6f64f0c53bf61d50b40f71b122fdb50cb77466d",
+      "size": 9858
+    },
+    {
+      "path": "dataset/candles/ETH.ndjson.gz",
+      "sha256": "19f777e554ef1156e5414786670650668c5bebc6ffd7c6465cca3a8b34311594",
+      "size": 9931
+    },
+    {
+      "path": "dataset/candles/RAY.ndjson.gz",
+      "sha256": "fe40d3f5f560baff4b1d493efd22ae13f5d0456b96cae4605d0f637de812a82c",
+      "size": 8428
+    },
+    {
+      "path": "dataset/candles/SOL.ndjson.gz",
+      "sha256": "30666581895fa203396e8fe9aba3dc85aa39cb4dc478e81c86de2c92fc8cc88a",
+      "size": 9714
+    },
+    {
+      "path": "dataset/manifest.json",
+      "sha256": "1595fd5e702666de0e43e3693f1974592530eb1d1afb3f912334b1e785bfd482",
+      "size": 3566
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "adfd84b9391caa29de20ab02106eb53911e77cb5df5942459615ccdc48f57ccf",
+      "size": 22365
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "6906ab1888f90352dc57ff9852ca90b42f9647055950cd80e69c25b935033bd7",
+      "size": 22365
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "151ae7bcc1d11198bb11633ecbd269c86b1c4e5476078b17566353a5af97ec2b",
+      "size": 3451738
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "41856aa9b57f4aef7c0b4211dc086ae3f0cebf047db27d028eb5899586a556ba",
+      "size": 85
+    },
+    {
+      "path": "protocol.schema.json",
+      "sha256": "cd6a18cf465776127bbf15817578f93b6a6b892d908f4d11bf5be787c5d92245",
+      "size": 2725
+    }
+  ]
+}

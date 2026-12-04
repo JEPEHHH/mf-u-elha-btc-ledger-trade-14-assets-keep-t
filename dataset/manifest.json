@@ -1,0 +1,112 @@
+{
+  "schema": "agent-fun/btc-ledger-dataset/v1",
+  "id": "btc-ledger-01-dev",
+  "status": "accepted",
+  "created_at": "2026-12-04T15:14:26.452Z",
+  "window": {
+    "start_ms": 1796083200000,
+    "end_ms": 1796342400000,
+    "steps": 288
+  },
+  "step_ms": 900000,
+  "usd_scale": 12,
+  "universe": [
+    "ETH",
+    "SOL",
+    "RAY"
+  ],
+  "sources": [
+    {
+      "series": "BTC",
+      "symbol": "CBBTC",
+      "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+      "pool": "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM",
+      "venue": "orca-whirlpool",
+      "quote": "USDC",
+      "price_scale": 5,
+      "recording": "btc-usdc-1m",
+      "record_sha256": "7616ce74b972bb0835f260f12151c8ba8e1b83c763601aa7b0d362efcb3c1962",
+      "pools_sha256": "ff9f5326f9c92044669f5086d152e5b351dd6d4d309d3eaef6ac6570a8abe986",
+      "sample_every_ms": 2000,
+      "covered_until_ms": 1796397250000
+    },
+    {
+      "series": "ETH",
+      "symbol": "WETH",
+      "mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+      "pool": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
+      "venue": "orca-whirlpool",
+      "quote": "SOL",
+      "price_scale": 6,
+      "recording": "solana-bars-1h-01",
+      "record_sha256": "d151cfdbe93eb55b78d65cad4d14f22e3947373fd28e2e1296746f000d78cf0a",
+      "pools_sha256": "a249d1a276313c3bc71fe407efe9bbf4ad7e6e52ef48bad640fcde92161eda62",
+      "sample_every_ms": 10000,
+      "covered_until_ms": 1796397260000
+    },
+    {
+      "series": "SOL",
+      "symbol": "SOL",
+      "mint": "So11111111111111111111111111111111111111112",
+      "pool": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+      "venue": "raydium-amm-v4",
+      "quote": "USDC",
+      "price_scale": 7,
+      "recording": "solana-bars-1h-01",
+      "record_sha256": "d151cfdbe93eb55b78d65cad4d14f22e3947373fd28e2e1296746f000d78cf0a",
+      "pools_sha256": "a249d1a276313c3bc71fe407efe9bbf4ad7e6e52ef48bad640fcde92161eda62",
+      "sample_every_ms": 10000,
+      "covered_until_ms": 1796397260000
+    },
+    {
+      "series": "RAY",
+      "symbol": "RAY",
+      "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "pool": "6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
+      "venue": "raydium-amm-v4",
+      "quote": "USDC",
+      "price_scale": 9,
+      "recording": "solana-bars-1h-01",
+      "record_sha256": "d151cfdbe93eb55b78d65cad4d14f22e3947373fd28e2e1296746f000d78cf0a",
+      "pools_sha256": "a249d1a276313c3bc71fe407efe9bbf4ad7e6e52ef48bad640fcde92161eda62",
+      "sample_every_ms": 10000,
+      "covered_until_ms": 1796397260000
+    }
+  ],
+  "files": [
+    {
+      "series": "BTC",
+      "path": "candles/BTC.ndjson.gz",
+      "sha256": "44af44a909d26f29d14a6fb8e6f64f0c53bf61d50b40f71b122fdb50cb77466d",
+      "bytes": 9858,
+      "candles": 288,
+      "gaps": 0
+    },
+    {
+      "series": "ETH",
+      "path": "candles/ETH.ndjson.gz",
+      "sha256": "19f777e554ef1156e5414786670650668c5bebc6ffd7c6465cca3a8b34311594",
+      "bytes": 9931,
+      "candles": 288,
+      "gaps": 0
+    },
+    {
+      "series": "SOL",
+      "path": "candles/SOL.ndjson.gz",
+      "sha256": "30666581895fa203396e8fe9aba3dc85aa39cb4dc478e81c86de2c92fc8cc88a",
+      "bytes": 9714,
+      "candles": 288,
+      "gaps": 0
+    },
+    {
+      "series": "RAY",
+      "path": "candles/RAY.ndjson.gz",
+      "sha256": "fe40d3f5f560baff4b1d493efd22ae13f5d0456b96cae4605d0f637de812a82c",
+      "bytes": 8428,
+      "candles": 288,
+      "gaps": 0
+    }
+  ],
+  "dataset_sha256": "020cc2662b7ab03fa044962af534705da8c84372ec1f719ff5656e1f8e52587f",
+  "fatal": null
+}

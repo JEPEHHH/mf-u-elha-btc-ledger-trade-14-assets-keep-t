@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://make.fun/schemas/agent-fun/btc-ledger/v1.json",
+  "title": "agent-fun/btc-ledger/v1",
+  "description": "makefun BTC ledger protocol v1: newline-delimited JSON, one candle line harness -> bot on stdin, answered by exactly one decision line bot -> harness on stdout before the next is sent; nothing else is sent, and stdin closes after the last answer. Harness lines are at most 1048576 bytes, bot lines at most 65536 bytes (UTF-8, the newline not counted). One line per asset with a candle at each 15-minute step, in the universe's order. Prices are integer decimal strings in pBTC (10^-12 BTC) per whole unit; volume is always \"0\". A decision buys or sells a whole percent (20 to 100) of total holdings, filled at the asset's next open with a 0.3% fee; any answer that is not a well-formed decision counts as a hold.",
+  "$defs": {
+    "harness_message": {
+      "type": "object",
+      "properties": {
+        "asset": {
+          "type": "string",
+          "pattern": "^(?!BTC$)[A-Z0-9]{1,20}$"
+        },
+        "t": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "open": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$"
+        },
+        "high": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$"
+        },
+        "low": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$"
+        },
+        "close": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]{0,19})$"
+        },
+        "volume": {
+          "type": "string",
+          "const": "0"
+        }
+      },
+      "required": [
+        "asset",
+        "t",
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume"
+      ],
+      "additionalProperties": false
+    },
+    "bot_message": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "action": {
+              "type": "string",
+              "const": "hold"
+            }
+          },
+          "required": [
+            "action"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "action": {
+              "type": "string",
+              "enum": [
+                "buy",
+                "sell"
+              ]
+            },
+            "pct": {
+              "type": "integer",
+              "minimum": 20,
+              "maximum": 100
+            }
+          },
+          "required": [
+            "action",
+            "pct"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}
